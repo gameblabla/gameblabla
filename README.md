@@ -20,13 +20,13 @@
       <sub>Single player Card battle game</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/gameblabla/CascadeFX">
-        <img src="https://github.com/user-attachments/assets/5daded7c-362b-4484-b07b-f6ee80acd79b" width="256" height="240" alt="Cascade FX" />
+      <a href="https://github.com/gameblabla/zfighter-pcfx">
+        <img src="https://github.com/gameblabla/zfighter-pcfx/raw/main/screenshots/gamer_shot_1914.png?raw=true" width="256" height="240" alt="Cascade FX" />
       </a>
       <br/>
-      <b><a href="https://github.com/gameblabla/CascadeFX">Cascade FX</a></b>
+      <b><a href="https://github.com/gameblabla/zfighter-pcfx">Z-Fighter</a></b>
       <br/>
-      <sub>Puzzle game for NEC PC-FX</sub>
+      <sub>3D Shmup game for NEC PC-FX</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/gameblabla/evilaustralians">
