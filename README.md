@@ -1,5 +1,5 @@
 
-## 🎮 Game
+## 🎮 Games
 
 <table>
   <tr>
