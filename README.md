@@ -1,12 +1,5 @@
-<h1 align="center">👋 Hi, I'm gameblabla</h1>
 
-<p align="center">
-  I make <b>games, emulators, tools, and ports</b> for retro and modern platforms.
-</p>
-
----
-
-## 🎮 Games I Made
+## 🎮 Game
 
 <table>
   <tr>
